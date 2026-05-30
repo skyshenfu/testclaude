@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Applications/**)",
+      "Bash(rm /opt/homebrew/bin/subl)",
+      "Bash(ln -s \"/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl\" /opt/homebrew/bin/subl)",
+      "Bash(/opt/homebrew/bin/subl --version)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx skills *)",
+      "Bash(playwright-cli *)",
+      "Skill(playwright-cli)"
+    ]
+  }
+}
